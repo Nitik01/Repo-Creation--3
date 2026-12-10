@@ -61,7 +61,3 @@ src/
 The page lists all 16 topics. Each topic has a short explanation and a separate live example. Read the matching `.jsx` file to see the code for that topic. The components are kept small so you can study them independently.
 
 The import/export topic also has a separate `Greeting.jsx` file to demonstrate a named export and a default export.
-
-## Note
-
-These are learning examples, not a production application. The examples use simple local data and browser interactions. They are intended to help you understand the React concepts and practise changing the code.
